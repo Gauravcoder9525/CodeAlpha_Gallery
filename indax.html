@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="full-img" id="fullImgBox">
+        <img src="/Users/gauravkumar/Downloads/images.jpeg" id="fullImg">
+         <span onclick="closeFullImg()">x</span>
+    </div>
+   <div class="img-gallery">
+    <img src="/Users/gauravkumar/Downloads/images.jpeg" onclick="openFullImg(this.src)">
+    <img src="/Users/gauravkumar/Downloads/images-2.jpeg" onclick="openFullImg(this.src)">
+    <img src="/Users/gauravkumar/Downloads/images-3.jpeg" onclick="openFullImg(this.src)">
+    <img src="/Users/gauravkumar/Downloads/images-4.jpeg" onclick="openFullImg(this.src)">
+    <img src="/Users/gauravkumar/Downloads/images-6.jpeg" onclick="openFullImg(this.src)">
+    <img src="/Users/gauravkumar/Downloads/images-7.jpeg" onclick="openFullImg(this.src)">
+
+   </div>   
+
+   <script>
+    var fullImgBox = document.getElementById("fullImgBox");
+    var fullImg = document.getElementById("fullImg");
+
+    function openFullImg(pic){
+        fullImgBox.style.display = "flex";
+        fullImg.src = pic;
+    }
+    function closeFullImg(){
+        fullImgBox.style.display = "none";
+    }
+   </script>
+</body>
+</html>
